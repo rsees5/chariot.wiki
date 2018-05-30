@@ -28,11 +28,11 @@ Your resistor selection will depend on your LED specifications. You will need on
 ## Software  
 
 **1. Unity** [Download Unity HERE](https://unity3d.com/get-unity/download)  
-Follow the steps through the Unity installer. Make sure that the Vuforia option is checked.  
+Unity will be used to develop the AR user interface. You can build your completed scene to be used on a number of different platforms. Follow the steps through the Unity installer. Make sure that the Vuforia option is checked, as well as any platforms you may want to use if you build your program into an app (Android, iOs, Windows, etc.).  
 
 
 **2. Vuforia** [Make Vuforia Account HERE](https://developer.vuforia.com/vui/auth/register)  
-The latest version of Unity contains a Vuforia engine, so you should not need a separate download for this. However, you will need to make an account to manage licenses and AR targets.
+Vuforia contains the tools needed to add AR to your Unity scene. The latest version of Unity contains a Vuforia engine, so you should not need a separate download for this. However, you will need to make an account to manage licenses and AR targets.
 
-**3. Arduino IDE**  
-
+**3. Arduino IDE** [Download Arduino IDE HERE](https://www.arduino.cc/en/Main/Software)  
+The Arduino IDE is the easiest tool to use to program your Arduinos. It supports C or C++ programming languages; most libraries are in C++. Follow the steps through the IDE installer.
