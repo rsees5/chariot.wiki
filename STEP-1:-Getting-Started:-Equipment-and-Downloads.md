@@ -28,6 +28,8 @@ Your resistor selection will depend on your LED specifications. You will need on
 ## Software  
 
 **1. Unity** [Download Unity HERE](https://unity3d.com/get-unity/download)  
+Follow the steps through the Unity installer. Make sure that the Vuforia option is checked.  
+
 
 **2. Vuforia** [Make Vuforia Account HERE](https://developer.vuforia.com/vui/auth/register)  
 The latest version of Unity contains a Vuforia engine, so you should not need a separate download for this. However, you will need to make an account to manage licenses and AR targets.
