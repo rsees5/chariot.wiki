@@ -1,0 +1,1 @@
+Information on software and hardware requirements for the project
