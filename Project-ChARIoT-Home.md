@@ -6,6 +6,8 @@ ChARIoT is a combination of augmented reality (AR) and internet of things (IoT) 
 
 Check back to this wiki for future work, as this project is still being developed and explored.
 
-The pages in the sidebar include detailed step-by-step instructions for each component of the project. Minimum experience/prior knowledge is required in order to make ChARIoT work for you!
+The pages in the sidebar include detailed step-by-step instructions for each component of the project. Minimum experience/prior knowledge is required in order to make ChARIoT work for you!  
+
+![](https://github.com/rsees5/chariot/blob/master/wiki_images/ChARIoTLogo.JPG)
 
 
