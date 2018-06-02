@@ -1,1 +1,13 @@
-Arduino information here
+# This page will explain how to set up your Arduino and circuit.  
+
+1) Open the Arduino IDE and the sketch from [this repository](https://github.com/rsees5/chariot/tree/master/arduino/solo) to download onto your Arduino. The code is commented to help you understand what it's doing.  
+
+2) Build your integrated circuit using the Arduino, resistors, LEDs, breadboard, and jumper cables called out in Step 1. It should look something like this:  
+
+Note that the LEDs are connected to pins 10 (red), 11 (yellow), and 12 (green). You can change these output pins in the code if you want, but for now we'll use what's been written.
+
+2) Plug your Arduino in to the computer using your USB cable. You should see the Arduino's onboard LED flick on and off to show that it's powered on.
+
+3) Check that your IDE is set up to write to your Arduino.  
+
+4) Compile and upload the sketch onto the Arduino. If there are no issues, it should be ready to run, and your LEDs should all be on.  
