@@ -4,7 +4,7 @@
 
 2) Build your integrated circuit using the Arduino, resistors, LEDs, breadboard, and jumper cables called out in Step 1. It should look something like this:  
 
-Note that the LEDs are connected to pins 10 (red), 11 (yellow), and 12 (green). You can change these output pins in the code if you want, but for now we'll use what's been written.
+Note that the LEDs are connected to pins 10 (green), 11 (yellow), and 12 (red). You can change these output pins in the code if you want, but for now we'll use what's been written.
 
 2) Plug your Arduino in to the computer using your USB cable. You should see the Arduino's onboard LED flick on and off to show that it's powered on.
 
