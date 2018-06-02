@@ -1,5 +1,3 @@
-# This page will explain how to set up your Arduino and circuit.  
-
 1) Open the Arduino IDE and the sketch from [this repository](https://github.com/rsees5/chariot/tree/master/arduino/solo) to download onto your Arduino. The code is commented to help you understand what it's doing.  
 
 2) Build your integrated circuit using the Arduino, resistors, LEDs, breadboard, and jumper cables called out in Step 1. It should look something like this:  
