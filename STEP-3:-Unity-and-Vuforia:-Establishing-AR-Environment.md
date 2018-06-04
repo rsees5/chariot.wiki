@@ -27,4 +27,3 @@ Follow the instructions and click on your newly created license key. Copy the te
 ![](https://github.com/rsees5/chariot/blob/master/wiki_images/TargetManagerReady.png)  
 
 After you have uploaded all your target images, click the **Download Database** button and import it into your Unity scene by double-clicking the downloaded file and clicking **Import**. You should see your database appear under the Databases menu; click the box next to it to load it, and an option will appear to Activate it - click that one as well.  
-![](https://github.com/rsees5/chariot/blob/master/wiki_images/AddDatabase.png)
