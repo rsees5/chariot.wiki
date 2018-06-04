@@ -27,3 +27,7 @@ Follow the instructions and click on your newly created license key. Copy the te
 ![](https://github.com/rsees5/chariot/blob/master/wiki_images/TargetManagerReady.png)  
 
 After you have uploaded all your target images, click the **Download Database** button and import it into your Unity scene by double-clicking the downloaded file and clicking **Import**. You should see your database appear under the Databases menu; click the box next to it to load it, and an option will appear to Activate it - click that one as well.  
+![](https://github.com/rsees5/chariot/blob/master/wiki_images/AddDatabase.png)  
+
+6) Finally, add an ImageTarget to your scene to establish your AR Setting. To do this, select **GameObject -> Vuforia -> Image**. In the Inspector window, under Image Target Behavior (Script), change the Database to your imported database, and in the Image Target drop down menu you will see all the images you included in your database. You can also change the scale of your image under Transform. Repeat this step for every image target you want to include in your project.  
+![](https://github.com/rsees5/chariot/blob/master/wiki_images/ImageTarget.png)
