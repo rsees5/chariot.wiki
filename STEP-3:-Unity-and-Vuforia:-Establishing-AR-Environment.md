@@ -1,3 +1,5 @@
+## In this step you will set up your Unity project for augmented reality using Vuforia. After completing this step, you will be able to add objects into your scene which will appear when you view your AR target image.
+
 1) Open Unity and create a new 3D project.  
 
 2) Enable Vuforia in Player Settings by going to **Edit -> Project Settings -> Player** and checking the Vuforia Augmented Reality box under XR Settings in the Inspector window.
