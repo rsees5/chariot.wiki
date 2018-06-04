@@ -5,6 +5,9 @@
 2) Enable Vuforia in Player Settings by going to **Edit -> Project Settings -> Player** and checking the Vuforia Augmented Reality box under XR Settings in the Inspector window.  
 ![](https://github.com/rsees5/chariot/blob/master/wiki_images/EnableVuforia.png)  
 
+In the same menu, under Other Settings - Configuration, change the API Compatibility Level to .NET 2.0.  
+![](https://github.com/rsees5/chariot/blob/master/wiki_images/API_Settings.png)  
+
 2) To set up your AR environment, go to **GameObject -> Vuforia -> AR Camera**. You may get a pop-up window saying that Vuforia needs to import assets; click Import and give it a minute. After that finishes, your scene should look like this:  
 ![](https://github.com/rsees5/chariot/blob/master/wiki_images/ReadyScreen.png)  
 
